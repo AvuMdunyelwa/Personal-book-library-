@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Library</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div id="logo">
+            <h1><img src="items/book-solid (1).svg" alt="book-icon">MY BOOKS</h1>
+        </div>
+        <ul>
+            <li id="nav-add-btn">Add</li>
+            <li id="edit-btn">Edit</li>
+        </ul>
+    </nav>
+
+    <main>
+        <div id="hero-section">
+            <div id="hero-intro">
+
+                <h1>Welcome to your own personal library</h1>
+                <p>Store your favourite books to keep track of books you've read.<br> <span>Add one now</span></p>
+    
+                <button id="open-modal">Add</button>
+            </div>
+            <aside>
+            </aside>
+        </div>
+
+        <div id="library">
+            <h1 class="library-title">Library</h1>
+            <p class="total-of-books">5 books</p>
+
+            <div id="book-collection">
+             
+            </div>
+
+        </div>
+    </main>
+    <dialog id="modal">
+        <div id="books-info-container">
+            <div id="add-cover-image">
+                <input type="file" id="image-input" accept="image/*">
+                <img id="image-preview" />
+            </div>
+            <div id="add-book">
+                <h4>Add new book</h4>
+    
+    
+                <form action="text">
+                    <div id="name-of-the-book" class="box">
+                        <label for="name-of-book">Name of book:</label>
+                        <input type="text" id="name-of-book">
+                    </div>
+        
+                    <div id="name-of-the-author" class="box">
+                        <label for="name-of-author">Author:</label>
+                        <input type="text" id="name-of-author">
+                    </div>
+        
+                    <div id="year-release" class="box">
+                        <label for="year-of-release">Year released:</label>
+                        <input type="text" id="year-of-release">
+                    </div>
+        
+                        <div id="year-release" class="box">
+                            <label for="number-of-pages">Pages:</label>
+                            <input type="number" id="number-of-pages">
+                        </div>
+            
+                        <div id="rating" class="box">
+                            <label for="rating">Rate:</label>
+                            <input type="number" id="ratings" placeholder="Out of 5">
+                        </div>
+                  
+                </form>
+    
+                <div id="controls">
+                    <button id="close-modal">
+                        close
+                    </button>
+                    <button id="add-details">
+                        add
+                    </button>
+                </div>
+    
+            </div>
+        </div>
+    </dialog>
+
+    
+    <script src="index.js"></script>
+</body>
+</html>
